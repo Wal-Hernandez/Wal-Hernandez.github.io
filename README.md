@@ -1,4 +1,4 @@
-# Walter Hernández — Portfolio
+# Walter Hernandez — Portfolio
 
 Personal portfolio built with React and Vite.
 
