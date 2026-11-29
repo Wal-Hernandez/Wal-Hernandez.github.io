@@ -1,0 +1,131 @@
+
+.contact-section {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.contact-content {
+  max-width: 760px;
+}
+
+.contact-label {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.contact-content h2 {
+  margin-bottom: 20px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.contact-description {
+  max-width: 600px;
+  margin-bottom: 36px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.contact-email {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 22px;
+  margin-bottom: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.contact-email > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.contact-email-label {
+  color: var(--muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+}
+
+.contact-email-address {
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.contact-email button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 9px 13px;
+  color: var(--foreground);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.contact-email button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.contact-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--foreground);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s, opacity 0.2s;
+}
+
+.contact-actions a:hover {
+  color: var(--accent);
+}
+
+.contact-actions .contact-primary-button {
+  padding: 13px 18px;
+  color: var(--background);
+  background: var(--foreground);
+  border-radius: 6px;
+}
+
+.contact-actions .contact-primary-button:hover {
+  color: var(--background);
+  opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .contact-email {
+    align-items: flex-start;
+  }
+
+  .contact-actions {
+    gap: 20px;
+  }
+}
